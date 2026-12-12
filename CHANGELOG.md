@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+Submissions use the CEUR-WS proceedings template (1-column template), which now links to its Overleaf
+page.
+
 The Honorary Chair is back under Organization, before the Workshop Chairs, in the keynote speakers'
 type: as its own section it had no menu link.
 

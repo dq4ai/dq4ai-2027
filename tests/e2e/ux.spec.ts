@@ -213,12 +213,17 @@ test.describe("authors' tasks", () => {
       return;
     }
     await expect(line).toContainText(
-      "Authors must format their submissions according to the CEUR-WS proceedings template, and " +
+      "Authors must format their submissions according to the CEUR-WS proceedings template " +
+        "(1-column template), and " +
         "all submissions in PDF format should be submitted through EasyChair.",
     );
-    await expect(line.getByRole("link", { name: "CEUR-WS proceedings template" })).toHaveAttribute(
+    await expect(
+      line.getByRole("link", {
+        name: "CEUR-WS proceedings template (1-column template)",
+      }),
+    ).toHaveAttribute(
       "href",
-      "https://ceur-ws.org/HOWTOSUBMIT.html",
+      "https://www.overleaf.com/latex/templates/template-for-submissions-to-ceur-workshop-proceedings-ceur-ws-dot-org/wqyfdgftmcfw",
     );
     await expect(line.getByRole("link", { name: "EasyChair" })).toHaveAttribute(
       "href",

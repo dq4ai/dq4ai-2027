@@ -23,8 +23,8 @@ submissionUrl: https://easychair.org/conferences/?conf=dq4ai2027
 proceedings:
   name: CEUR Workshop Proceedings
   url: https://ceur-ws.org/
-paperTemplate: CEUR-WS proceedings template
-paperTemplateUrl: https://ceur-ws.org/HOWTOSUBMIT.html # Address of the template file or page
+paperTemplate: CEUR-WS proceedings template (1-column template)
+paperTemplateUrl: https://www.overleaf.com/latex/templates/template-for-submissions-to-ceur-workshop-proceedings-ceur-ws-dot-org/wqyfdgftmcfw # Address of the template file or page
 reviewModel: TBA # e.g. double-blind
 deployment:
   githubOwner: dq4ai
