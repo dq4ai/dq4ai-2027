@@ -56,6 +56,9 @@ nowhere. Set `submissionUrl` to the real address and "here" becomes that link.
 `paperTemplate` in `site.yaml` is the template's name, and `paperTemplateUrl` is where to get it.
 Once both are set, the name becomes a link.
 
+`submissionLinks` is an optional list of further links, such as guidelines and templates, each with a
+`label` and a `url`. They are listed under the submission sentence.
+
 ## Set or extend a deadline
 
 Deadlines end at 23:59 Anywhere on Earth, which is written with `-12:00`:

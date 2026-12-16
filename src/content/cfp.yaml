@@ -68,9 +68,9 @@ paperTypes:
       for AI. They may highlight gaps in existing approaches, present challenging use cases, and
       propose directions for future research.
 paperLengths: >-
-  The workshop will accept full papers (up to 8 pages, including references) and short papers
+  The workshop will accept full papers (up to 8 pages, excluding references) and short papers
   describing work in progress, demos/systems/applications, or vision/innovative ideas (up
-  to 4 pages, including references).
+  to 4 pages, excluding references).
 proceedingsNote: >-
   Accepted papers will be published in the CEUR Workshop Proceedings, subject to the applicable
   publication policies.

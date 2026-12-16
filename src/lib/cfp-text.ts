@@ -85,6 +85,7 @@ export function buildCfpText({ site, cfp, deadlines, chairs, siteUrl }: CfpTextI
     ...(site.paperTemplateUrl && isKnown(site.paperTemplateUrl)
       ? [`  Template link: ${site.paperTemplateUrl}`]
       : []),
+    ...(site.submissionLinks ?? []).map((link) => `  ${link.label}: ${link.url}`),
     `  Review model: ${known(site.reviewModel)}`,
     "",
     wrapText(`${cfp.proceedingsNote} ${cfp.presentation}`),

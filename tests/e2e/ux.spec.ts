@@ -223,13 +223,27 @@ test.describe("authors' tasks", () => {
       }),
     ).toHaveAttribute(
       "href",
-      "https://www.overleaf.com/latex/templates/template-for-submissions-to-ceur-workshop-proceedings-ceur-ws-dot-org/wqyfdgftmcfw",
+      "https://www.overleaf.com/latex/templates/template-for-submissions-to-ceur-workshop-proceedings-ceur-ws-dot-org/pkfscdkgkhcq",
     );
     await expect(line.getByRole("link", { name: "EasyChair" })).toHaveAttribute(
       "href",
       "https://easychair.org/conferences/?conf=dq4ai2027",
     );
     await expect(line.locator(".link-pending")).toHaveCount(0);
+    const links = submission.locator(".submission-links a");
+    await expect(links).toHaveCount(3);
+    for (const [name, href] of [
+      ["Detailed publication guidelines", "https://ceur-ws.org/HOWTOSUBMIT.html"],
+      ["Paper templates and formatting instructions", "https://ceur-ws.org/Vol-XXX/"],
+      [
+        "Overleaf LaTeX template",
+        "https://www.overleaf.com/latex/templates/template-for-submissions-to-ceur-workshop-proceedings-ceur-ws-dot-org/pkfscdkgkhcq",
+      ],
+    ] as const) {
+      await expect(
+        submission.locator(".submission-links").getByRole("link", { name }),
+      ).toHaveAttribute("href", href);
+    }
   });
 
   test("the organizers' status note appears once they write one", async ({ page }, testInfo) => {
@@ -726,10 +740,10 @@ test.describe("less at once", () => {
     );
     if (!populated(testInfo.project.name)) {
       await expect(categories.locator(".paper-lengths")).toContainText(
-        "full papers (up to 8 pages, including references)",
+        "full papers (up to 8 pages, excluding references)",
       );
       await expect(categories.locator(".paper-lengths")).toContainText(
-        "(up to 4 pages, including references)",
+        "(up to 4 pages, excluding references)",
       );
     }
   });

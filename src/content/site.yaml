@@ -24,7 +24,14 @@ proceedings:
   name: CEUR Workshop Proceedings
   url: https://ceur-ws.org/
 paperTemplate: CEUR-WS proceedings template (1-column template)
-paperTemplateUrl: https://www.overleaf.com/latex/templates/template-for-submissions-to-ceur-workshop-proceedings-ceur-ws-dot-org/wqyfdgftmcfw # Address of the template file or page
+paperTemplateUrl: https://www.overleaf.com/latex/templates/template-for-submissions-to-ceur-workshop-proceedings-ceur-ws-dot-org/pkfscdkgkhcq # Address of the template file or page
+submissionLinks: # Listed under the submission sentence
+  - label: Detailed publication guidelines
+    url: https://ceur-ws.org/HOWTOSUBMIT.html
+  - label: Paper templates and formatting instructions
+    url: https://ceur-ws.org/Vol-XXX/
+  - label: Overleaf LaTeX template
+    url: https://www.overleaf.com/latex/templates/template-for-submissions-to-ceur-workshop-proceedings-ceur-ws-dot-org/pkfscdkgkhcq
 reviewModel: TBA # e.g. double-blind
 deployment:
   githubOwner: dq4ai
