@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+Page limits exclude references: full papers up to 8 pages, short papers up to 4. Submission lists
+CEUR-WS's publication guidelines, its paper templates and the Overleaf template (`submissionLinks`
+in `site.yaml`).
+
 Submissions use the CEUR-WS proceedings template (1-column template), which now links to its Overleaf
 page.
 

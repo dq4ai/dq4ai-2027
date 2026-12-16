@@ -44,6 +44,15 @@ const facts = [
       )}
       .
     </p>
+    {site.submissionLinks && (
+      <ul class="submission-links">
+        {site.submissionLinks.map((link) => (
+          <li>
+            <ExternalLink href={link.url}>{link.label}</ExternalLink>
+          </li>
+        ))}
+      </ul>
+    )}
     {facts.length > 0 && (
       <dl class="facts">
         {facts.map((fact) => (

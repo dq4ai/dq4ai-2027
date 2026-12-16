@@ -52,6 +52,8 @@ export const siteSchema = z.strictObject({
   proceedings: z.strictObject({ name: text, url: httpUrl }),
   paperTemplate: text,
   paperTemplateUrl: urlOrTba.optional(),
+  /** Optional: guidelines and templates, listed under the submission sentence. */
+  submissionLinks: z.array(z.strictObject({ label: text, url: httpUrl })).optional(),
   /** Optional: when the organizers expect to announce what is still unknown. */
   statusNote: text.optional(),
   reviewModel: text,

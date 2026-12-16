@@ -25,6 +25,9 @@ proceedings:
   url: https://ceur-ws.org/
 paperTemplate: Example template
 paperTemplateUrl: https://example.org/template.zip
+submissionLinks:
+  - label: Example publication guidelines
+    url: https://example.org/guidelines
 statusNote: Example status note from the organizers.
 reviewModel: double-blind
 deployment:
